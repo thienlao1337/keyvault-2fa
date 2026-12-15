@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KeyVault 2FA</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+
+    <!-- Lock -->
+    <string name="lock_title">Vault locked</string>
+    <string name="lock_subtitle">Authenticate to view your codes</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_prompt_title">Unlock KeyVault</string>
+    <string name="lock_prompt_subtitle">Confirm it’s you to view your codes</string>
+    <string name="lock_no_credential_title">Set up a screen lock</string>
+    <string name="lock_no_credential_body">KeyVault protects your 2FA secrets with your device PIN, pattern, password or biometrics. Set up a screen lock to continue.</string>
+    <string name="lock_open_settings">Open security settings</string>
+
+    <!-- Vault -->
+    <string name="vault_title">KeyVault 2FA</string>
+    <string name="vault_lock_now">Lock now</string>
+    <string name="vault_search_hint">Search accounts</string>
+    <string name="vault_clear_search">Clear search</string>
+    <string name="vault_add">Add account</string>
+    <string name="vault_empty_title">No accounts yet</string>
+    <string name="vault_empty_body">Tap “Add account” to scan a QR code or enter a setup key.</string>
+    <string name="vault_no_matches">No accounts match “%1$s”</string>
+    <string name="vault_more_options">More options for %1$s</string>
+    <string name="vault_code_copied">Code for %1$s copied</string>
+    <string name="vault_account_added">%1$s added</string>
+    <string name="vault_account_deleted">%1$s deleted</string>
+    <string name="vault_delete_title">Delete account?</string>
+    <string name="vault_delete_body">“%1$s” will be removed from this device. Make sure you have another way to sign in, or you could lose access to that account.</string>
+    <string name="add_sheet_scan">Scan QR code</string>
+    <string name="add_sheet_manual">Enter setup key</string>
+
+    <!-- Scanner -->
+    <string name="scan_title">Scan QR code</string>
+    <string name="scan_hint">Point the camera at the otpauth QR code shown by the service</string>
+    <string name="scan_enter_manually">Enter key manually</string>
+    <string name="scan_permission_title">Camera access needed</string>
+    <string name="scan_permission_body">The camera is only used to read QR codes. Images never leave your device.</string>
+    <string name="scan_permission_grant">Allow camera</string>
+    <string name="scan_permission_settings">Open app settings</string>
+    <string name="scan_confirm_title">Add this account?</string>
+    <string name="scan_confirm_details">Algorithm: %1$s · Digits: %2$d · Period: %3$ds</string>
+    <string name="scan_saving">Saving…</string>
+
+    <!-- otpauth parse errors -->
+    <string name="parse_not_otpauth">This QR code is not a 2FA setup code</string>
+    <string name="parse_malformed">This QR code is damaged or malformed</string>
+    <string name="parse_unsupported_type">“%1$s” codes are not supported (only time-based TOTP)</string>
+    <string name="parse_missing_secret">The QR code contains no secret key</string>
+    <string name="parse_invalid_secret">The secret key in this QR code is invalid</string>
+    <string name="parse_unsupported_algorithm">Unsupported algorithm “%1$s”</string>
+    <string name="parse_invalid_digits">Unsupported number of digits “%1$s”</string>
+    <string name="parse_invalid_period">Unsupported period “%1$s”</string>
+    <string name="parse_missing_label">The QR code has no account name or issuer</string>
+    <string name="parse_label_too_long">The account name in this QR code is too long</string>
+    <string name="error_duplicate">This account is already in your vault</string>
+
+    <!-- Manual entry -->
+    <string name="manual_title">Enter setup key</string>
+    <string name="manual_issuer">Service (optional)</string>
+    <string name="manual_account_name">Account name</string>
+    <string name="manual_secret">Setup key</string>
+    <string name="manual_show_secret">Show key</string>
+    <string name="manual_hide_secret">Hide key</string>
+    <string name="manual_algorithm">Algorithm</string>
+    <string name="manual_digits">Digits</string>
+    <string name="manual_period">Period (seconds)</string>
+    <string name="manual_advanced">Most services use SHA1, 6 digits and 30 seconds. Change these only if the service says so.</string>
+
+    <!-- Field errors -->
+    <string name="field_required">Required</string>
+    <string name="field_secret_invalid_char">Invalid character “%1$s” at position %2$d (use A–Z and 2–7)</string>
+    <string name="field_secret_invalid_length">The key has an invalid length — check for a missing or extra character</string>
+    <string name="field_secret_invalid_padding">Invalid “=” padding at the end of the key</string>
+    <string name="field_unsupported_digits">Choose 6 or 8 digits</string>
+    <string name="field_not_a_number">Enter a whole number</string>
+    <string name="field_out_of_range">Allowed range: %1$d–%2$d</string>
+
+    <plurals name="vault_seconds_left">
+        <item quantity="one">%1$d second left</item>
+        <item quantity="other">%1$d seconds left</item>
+    </plurals>
+    <plurals name="field_too_long">
+        <item quantity="one">At most %1$d character</item>
+        <item quantity="other">At most %1$d characters</item>
+    </plurals>
+    <plurals name="field_secret_too_short">
+        <item quantity="one">The key is too short (at least %1$d character)</item>
+        <item quantity="other">The key is too short (at least %1$d characters)</item>
+    </plurals>
+</resources>
