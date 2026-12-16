@@ -61,7 +61,7 @@ fun LockScreen(viewModel: LockViewModel = hiltViewModel()) {
 }
 
 @Composable
-private fun LockContent(state: LockUiState, onUnlock: () -> Unit, onOpenSecuritySettings: () -> Unit) {
+internal fun LockContent(state: LockUiState, onUnlock: () -> Unit, onOpenSecuritySettings: () -> Unit) {
     Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         Column(
             modifier = Modifier

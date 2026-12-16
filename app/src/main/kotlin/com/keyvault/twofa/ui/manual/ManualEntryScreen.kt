@@ -65,7 +65,7 @@ fun ManualEntryScreen(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun ManualEntryContent(
+internal fun ManualEntryContent(
     state: ManualEntryUiState,
     onAction: (ManualEntryAction) -> Unit,
     onBack: () -> Unit,

@@ -83,7 +83,7 @@ fun VaultScreen(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun VaultContent(
+internal fun VaultContent(
     state: VaultUiState,
     snackbarHostState: SnackbarHostState,
     onAction: (VaultAction) -> Unit,

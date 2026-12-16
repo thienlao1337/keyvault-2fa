@@ -9,6 +9,14 @@ lock, and screenshots and recents previews are blocked.
 > Status: work in progress. The vault, app lock, QR scanner and manual entry are implemented.
 > Encrypted backup export/import (`.kv2fa`) exists in the domain layer; its Settings screen is next.
 
+## Screenshots
+
+| Vault | Dark theme | Manual entry | Lock |
+|---|---|---|---|
+| ![Vault](docs/screenshots/vault_accounts.png) | ![Vault, dark](docs/screenshots/vault_accounts_dark.png) | ![Manual entry with errors](docs/screenshots/manual_errors.png) | ![Lock screen](docs/screenshots/lock_available.png) |
+
+These are rendered on the JVM by Robolectric + Roborazzi from `ScreenshotTest`, not captured on a device.
+
 ## Features
 
 - **Live vault**: codes follow the system clock, with a Canvas countdown ring that turns red in the
@@ -49,6 +57,13 @@ Run the unit tests (JUnit 5):
 
 ```bash
 ./gradlew :domain:test :app:testDebugUnitTest
+```
+
+Render screenshots of the screens without a device (Robolectric + Roborazzi), saved to
+`app/build/outputs/roborazzi/`:
+
+```bash
+./gradlew :app:recordRoborazziDebug
 ```
 
 Run lint:
